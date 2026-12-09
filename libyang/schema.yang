@@ -1,0 +1,12 @@
+module st001 {
+  namespace "urn:st001";
+  prefix s;
+
+  leaf b {
+    type bits {
+      bit maxbit {
+        position 4294967295;
+      }
+    }
+  }
+}
